@@ -1,0 +1,101 @@
+/* --- SECCIÓN --- */
+.skills-section {
+  padding: 80px 20px;
+  background-color: #020617;
+}
+
+.skills-container {
+  max-width: 1100px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* --- GRID DE 3 COLUMNAS --- */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* --- CARTA DE SKILL --- */
+.skill-card {
+  background: #1e1e1e;
+  border-radius: 12px;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  border: 1px solid #333;
+  border-top: 4px solid #d4af37; 
+  transition: transform 0.3s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-5px);
+}
+
+.skill-header {
+  margin-bottom: 25px;
+}
+
+.skill-category {
+  font-size: 1.4rem;
+  color: #ffffff;
+  margin: 0;
+  font-weight: 600;
+}
+
+/* --- LISTA DE ITEMS --- */
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.skill-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 90px;
+  height: 90px;
+  font-size: 0.8rem;
+  color: #cccccc;
+  background-color: #2a2a2a;
+  border: 1px solid #333;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.tech-icon {
+  width: 32px;
+  height: 32px;
+  /* Eliminado el grayscale para que el color sea siempre visible */
+  transition: transform 0.3s ease;
+}
+
+/* Hover suave en el item sin cambiar a blanco y negro */
+.skill-item:hover {
+  background-color: #1e1e1e;
+  border-color: #d4af37;
+  transform: translateY(-5px);
+  color: #d4af37;
+}
+
+.skill-item:hover .tech-icon {
+  transform: scale(1.1);
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 900px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+}

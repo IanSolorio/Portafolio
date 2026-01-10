@@ -1,0 +1,154 @@
+/* --- CONTENEDOR GENERAL --- */
+.projects-section {
+  padding: 100px 20px;
+  background-color: #020617;
+}
+
+.projects-container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  color: #ffffff; 
+  margin-bottom: 10px;
+  font-weight: 800;
+}
+
+.section-subtitle {
+  color: #b3b3b3; 
+  font-size: 1rem;
+}
+
+/* --- GRID SYSTEM --- */
+.projects-grid {
+  display: grid;
+  /* Ajustamos el minmax para que las cards sean más anchas y luzcan las capturas */
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); 
+  gap: 40px;
+}
+
+/* --- TARJETA DEL PROYECTO --- */
+.project-card {
+    background: #0f172a; 
+    border-radius: 24px;
+    overflow: hidden;
+    border: 1px solid rgba(152, 118, 70, 0.1); 
+    transition: all 0.4s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+/* IMAGEN PREDOMINANTE */
+.project-image-container {
+    width: 100%;
+    height: 300px; /* Altura aumentada para mayor impacto */
+    overflow: hidden;
+    position: relative;
+    padding: 0; /* Imagen sangrada hasta el borde */
+    background-color: #000;
+}
+
+.project-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Cambiado a cover para llenar todo el espacio visual */
+    transition: transform 0.8s cubic-bezier(0.2, 1, 0.3, 1);
+}
+
+.project-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, transparent 60%, rgba(2, 6, 23, 0.9));
+  pointer-events: none;
+}
+
+/* EFECTO HOVER */
+.project-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7);
+    border-color: #987646;
+}
+
+.project-card:hover .project-img {
+    transform: scale(1.1);
+}
+
+/* CONTENIDO SINTETIZADO */
+.project-content {
+    padding: 20px 25px; /* Padding reducido para dar aire a la imagen */
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.project-title {
+    font-size: 1.4rem;
+    color: #ffffff; 
+    font-weight: 700;
+}
+
+.project-description {
+    color: #94a3b8; 
+    line-height: 1.5;
+    font-size: 0.95rem;
+    margin-bottom: 5px;
+}
+
+/* TAGS */
+.project-tech-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tech-tag {
+    background-color: rgba(152, 118, 70, 0.1); 
+    color: #987646; 
+    border: 1px solid rgba(152, 118, 70, 0.2);
+    padding: 2px 10px;
+    border-radius: 100px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+/* LINKS */
+.project-links {
+    display: flex;
+    gap: 20px;
+    padding-top: 15px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05); 
+}
+
+.link-github, .link-demo {
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.85rem;
+    color: #987646;
+    transition: all 0.3s ease;
+}
+
+.link-github { color: #cbd5e1; }
+.link-github:hover { color: #ffffff; }
+.link-demo:hover { color: #f3e5ab; text-decoration: underline; }
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+  .project-image-container {
+    height: 250px;
+  }
+}

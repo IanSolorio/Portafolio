@@ -1,0 +1,100 @@
+/* --- SECCIÓN --- */
+.experience-section {
+  padding: 100px 20px;
+  /* Gradiente sutil para continuar la fusión */
+  background-color: #020617;
+  color: #ffffff;
+}
+
+.experience-container {
+  max-width: 800px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #ffffff;
+  margin-bottom: 60px;
+  font-weight: 700;
+}
+
+/* --- TIMELINE --- */
+.timeline {
+  position: relative;
+  /* Línea más sutil con degradado para que se vea moderna */
+  border-left: 2px solid rgba(255, 255, 255, 0.1); 
+  margin-left: 20px;
+}
+
+.timeline-item {
+  margin-bottom: 60px;
+  padding-left: 40px;
+  position: relative;
+}
+
+/* PUNTITO DORADO */
+.timeline-dot {
+  position: absolute;
+  left: -9px;
+  top: 0;
+  width: 16px;
+  height: 16px;
+  background-color: #000000; /* Fondo negro */
+  border-radius: 50%;
+  border: 3px solid #d4af37; /* Borde Dorado */
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.5); /* Glow más fuerte para destacar en lo oscuro */
+}
+
+/* CONTENIDO */
+.timeline-date {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #000000;
+  background-color: #d4af37; 
+  padding: 4px 12px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+}
+
+.timeline-role {
+  font-size: 1.5rem;
+  color: #ffffff; 
+  margin: 0 0 5px 0;
+}
+
+.timeline-company {
+  font-size: 1.1rem;
+  color: #b3b3b3; 
+  font-weight: 400;
+  margin: 0 0 20px 0;
+  font-style: italic;
+}
+
+.timeline-description {
+  color: #cccccc; 
+  line-height: 1.7;
+  font-size: 1.05rem;
+}
+
+/* --- Añadir esto a tu Experiencia.css --- */
+
+.status-badge {
+  font-size: 0.75rem;
+  background-color: rgba(152, 118, 70, 0.2); /* Color basado en tu bronce #987646 */
+  color: #d4af37;
+  padding: 2px 8px;
+  border-radius: 4px;
+  margin-left: 10px;
+  border: 1px solid rgba(152, 118, 70, 0.3);
+  vertical-align: middle;
+}
+
+/* Para que los dos bloques Freelance se vean como una misma línea de tiempo */
+.timeline-role {
+  color: #ffffff;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}

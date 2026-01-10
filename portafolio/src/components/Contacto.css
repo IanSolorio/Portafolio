@@ -1,0 +1,115 @@
+/* --- SECCIÓN PRINCIPAL --- */
+.contact-section {
+  padding: 40px 20px 40px 20px; /* Reducido de 100px */
+  background-color: #050505;
+  color: #ffffff;
+  text-align: center;
+  border-top: 1px solid #111; 
+}
+
+.contact-container {
+  max-width: 600px; /* Más estrecho para mayor elegancia */
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* --- TIPOGRAFÍA --- */
+.contact-title {
+  font-size: 2.2rem; /* Reducido de 3rem */
+  font-weight: 800;
+  margin-bottom: 12px;
+  background: linear-gradient(90deg, #d4af37 0%, #f3e5ab 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.contact-text {
+  font-size: 1rem; /* Reducido de 1.2rem */
+  color: #888888;
+  line-height: 1.5;
+  margin-bottom: 30px; /* Reducido de 50px */
+}
+
+/* --- BOTONES --- */
+.contact-actions {
+  display: flex;
+  justify-content: center;
+  gap: 15px; /* Más juntos */
+  margin-bottom: 50px; /* Reducido de 80px */
+  flex-wrap: wrap;
+}
+
+.btn-contact {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px; /* Botones más pequeños y menos toscos */
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 0.9rem; /* Reducido de 1rem */
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+/* Botón Principal (Email) */
+.btn-contact.primary {
+  background-color: #d4af37;
+  color: #000000;
+  box-shadow: 0 4px 12px rgba(212, 175, 55, 0.2);
+}
+
+.btn-contact.primary:hover {
+  background-color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 255, 255, 0.3);
+}
+
+/* Botón Secundario (LinkedIn) */
+.btn-contact.secondary {
+  background-color: transparent;
+  border: 1.5px solid #d4af37; 
+  color: #d4af37;
+}
+
+.btn-contact.secondary:hover {
+  background-color: rgba(212, 175, 55, 0.1);
+  transform: translateY(-2px);
+}
+
+/* --- FOOTER INTEGRADO --- */
+.footer-copyright {
+  border-top: 1px solid #111;
+  padding-top: 30px; /* Reducido de 40px */
+  font-size: 0.8rem; /* Más discreto */
+  color: #555555;
+}
+
+.footer-copyright p {
+  margin: 3px 0;
+}
+
+.footer-copyright strong {
+  color: #d4af37;
+}
+
+.footer-location {
+  font-size: 0.75rem;
+  opacity: 0.6;
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 600px) {
+  .contact-title {
+    font-size: 1.8rem;
+  }
+  
+  .contact-actions {
+    gap: 10px;
+  }
+  
+  .btn-contact {
+    padding: 10px 20px;
+    font-size: 0.85rem;
+  }
+}
